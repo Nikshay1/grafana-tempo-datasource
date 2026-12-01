@@ -8,12 +8,12 @@ godebug fips140=off
 require (
 	github.com/gogo/protobuf v1.3.2
 	github.com/golang/protobuf v1.5.4
-	github.com/grafana/grafana-plugin-sdk-go v0.298.0
-	github.com/grafana/tempo/v3 v3.1.0-rc.1.0.20261119210622-2e493e1d3b68
+	github.com/grafana/grafana-plugin-sdk-go v0.303.1
+	github.com/grafana/tempo/v3 v3.1.1
 	github.com/magefile/mage v1.17.2
 	github.com/prometheus/client_golang v1.25.0
 	github.com/stretchr/testify v1.12.1
-	go.opentelemetry.io/collector/pdata v1.71.0
+	go.opentelemetry.io/collector/pdata v1.72.0
 	go.opentelemetry.io/otel v1.47.0
 	go.opentelemetry.io/otel/trace v1.47.0
 	google.golang.org/grpc v1.85.0
